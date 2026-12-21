@@ -1,6 +1,6 @@
 # The New Faces of Diversity in New York City (2000-2023)
 
-**Final project – MDAN622** · Alejandra Fernandez
+**Final project – MDAN622** · Claudia Alejandra Fernandez
 
 **Question:** what does New York City's diversity look like today, and where is the impact of new immigration most visible?
 
