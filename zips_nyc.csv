@@ -1,0 +1,212 @@
+zip,borough,borough_name,neighborhood,lat,lon
+10001,MN,Manhattan,Chelsea-Hudson Yards / Midtown South-Flatiron-Union Square,40.75064,-73.99728
+10002,MN,Manhattan,Lower East Side / Chinatown-Two Bridges,40.71597,-73.98692
+10003,MN,Manhattan,East Village / Greenwich Village,40.73184,-73.98915
+10004,MN,Manhattan,The Battery-Governors Island-Ellis Island-Liberty Island,40.69389,-74.01885
+10005,MN,Manhattan,Financial District-Battery Park City,40.70614,-74.00862
+10006,MN,Manhattan,Financial District-Battery Park City,40.70949,-74.01306
+10007,MN,Manhattan,Tribeca-Civic Center / Financial District-Battery Park City,40.71387,-74.00792
+10009,MN,Manhattan,East Village / Stuyvesant Town-Peter Cooper Village,40.72639,-73.97865
+10010,MN,Manhattan,Midtown South-Flatiron-Union Square / Gramercy,40.73899,-73.98243
+10011,MN,Manhattan,Chelsea-Hudson Yards / Greenwich Village,40.74173,-74.00037
+10012,MN,Manhattan,SoHo-Little Italy-Hudson Square / Greenwich Village,40.7256,-73.99794
+10013,MN,Manhattan,Tribeca-Civic Center / SoHo-Little Italy-Hudson Square,40.72001,-74.00472
+10014,MN,Manhattan,West Village / SoHo-Little Italy-Hudson Square,40.73407,-74.00601
+10016,MN,Manhattan,Murray Hill-Kips Bay / Midtown South-Flatiron-Union Square,40.74515,-73.97807
+10017,MN,Manhattan,East Midtown-Turtle Bay / Murray Hill-Kips Bay,40.75235,-73.9726
+10018,MN,Manhattan,Midtown-Times Square / Chelsea-Hudson Yards,40.75535,-73.99265
+10019,MN,Manhattan,Hell's Kitchen / Midtown-Times Square,40.76586,-73.9853
+10020,MN,Manhattan,Midtown-Times Square,40.75917,-73.98071
+10021,MN,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island / Upper East Side-Carnegie Hill,40.76963,-73.95899
+10022,MN,Manhattan,East Midtown-Turtle Bay / Midtown-Times Square,40.75856,-73.96787
+10023,MN,Manhattan,Upper West Side-Lincoln Square / Upper West Side (Central),40.77464,-73.97836
+10024,MN,Manhattan,Upper West Side (Central) / Upper East Side-Carnegie Hill,40.78534,-73.97138
+10025,MN,Manhattan,Upper West Side-Manhattan Valley / Upper West Side (Central),40.79825,-73.96831
+10026,MN,Manhattan,Harlem (South) / Morningside Heights,40.80302,-73.95348
+10027,MN,Manhattan,Morningside Heights / Manhattanville-West Harlem,40.81187,-73.95459
+10028,MN,Manhattan,Upper East Side-Yorkville / Upper East Side-Carnegie Hill,40.77643,-73.95339
+10029,MN,Manhattan,East Harlem (South) / East Harlem (North),40.79265,-73.94788
+10030,MN,Manhattan,Harlem (North) / Hamilton Heights-Sugar Hill,40.81826,-73.94283
+10031,MN,Manhattan,Hamilton Heights-Sugar Hill / Manhattanville-West Harlem,40.82486,-73.95022
+10032,MN,Manhattan,Washington Heights (South) / Hamilton Heights-Sugar Hill,40.839,-73.94282
+10033,MN,Manhattan,Washington Heights (North) / Washington Heights (South),40.84745,-73.9355
+10034,MN,Manhattan,Inwood / Washington Heights (North),40.86749,-73.92358
+10035,MN,Manhattan,East Harlem (North) / Harlem (South),40.79538,-73.92961
+10036,MN,Manhattan,Hell's Kitchen / Midtown-Times Square,40.75976,-73.99064
+10037,MN,Manhattan,Harlem (North) / East Harlem (North),40.81302,-73.93776
+10038,MN,Manhattan,Financial District-Battery Park City / Chinatown-Two Bridges,40.70945,-74.00286
+10039,MN,Manhattan,Harlem (North) / Hamilton Heights-Sugar Hill,40.82629,-73.93753
+10040,MN,Manhattan,Washington Heights (North) / Inwood,40.85807,-73.9296
+10044,MN,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,40.76209,-73.94981
+10065,MN,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island / Upper East Side-Carnegie Hill,40.76472,-73.96332
+10069,MN,Manhattan,Upper West Side-Lincoln Square,40.77752,-73.98875
+10075,MN,Manhattan,Upper East Side-Carnegie Hill / Upper East Side-Lenox Hill-Roosevelt Island,40.77342,-73.95642
+10103,MN,Manhattan,Midtown-Times Square,40.76078,-73.97767
+10110,MN,Manhattan,Midtown-Times Square,40.7545,-73.98226
+10111,MN,Manhattan,Midtown-Times Square,40.75953,-73.97858
+10112,MN,Manhattan,Midtown-Times Square,40.75891,-73.97904
+10115,MN,Manhattan,Morningside Heights,40.81085,-73.96374
+10119,MN,Manhattan,Midtown South-Flatiron-Union Square,40.75064,-73.99273
+10128,MN,Manhattan,Upper East Side-Yorkville / Upper East Side-Carnegie Hill,40.78151,-73.95018
+10152,MN,Manhattan,East Midtown-Turtle Bay,40.75872,-73.9718
+10153,MN,Manhattan,Midtown-Times Square,40.76362,-73.97244
+10154,MN,Manhattan,East Midtown-Turtle Bay,40.75778,-73.97249
+10162,MN,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,40.76936,-73.94986
+10165,MN,Manhattan,Midtown-Times Square,40.75213,-73.97872
+10167,MN,Manhattan,East Midtown-Turtle Bay,40.75465,-73.97477
+10168,MN,Manhattan,Murray Hill-Kips Bay,40.75145,-73.9771
+10169,MN,Manhattan,East Midtown-Turtle Bay,40.75467,-73.97643
+10170,MN,Manhattan,East Midtown-Turtle Bay,40.75263,-73.97588
+10171,MN,Manhattan,East Midtown-Turtle Bay,40.7559,-73.97386
+10172,MN,Manhattan,East Midtown-Turtle Bay,40.75527,-73.97431
+10173,MN,Manhattan,Midtown-Times Square,40.75379,-73.97961
+10174,MN,Manhattan,East Midtown-Turtle Bay,40.75144,-73.975
+10177,MN,Manhattan,Midtown-Times Square,40.75499,-73.97589
+10199,MN,Manhattan,Chelsea-Hudson Yards,40.75138,-73.99715
+10271,MN,Manhattan,Financial District-Battery Park City,40.70844,-74.01033
+10278,MN,Manhattan,Tribeca-Civic Center,40.71513,-74.00373
+10279,MN,Manhattan,Tribeca-Civic Center,40.71263,-74.00867
+10280,MN,Manhattan,Financial District-Battery Park City,40.71027,-74.01657
+10282,MN,Manhattan,Financial District-Battery Park City,40.71664,-74.01486
+10301,SI,Staten Island,West New Brighton-Silver Lake-Grymes Hill / St. George-New Brighton,40.62754,-74.09613
+10302,SI,Staten Island,Port Richmond / Westerleigh-Castleton Corners,40.63082,-74.13769
+10303,SI,Staten Island,Mariner's Harbor-Arlington-Graniteville / New Springville-Willowbrook-Bulls Head-Travis,40.63173,-74.16918
+10304,SI,Staten Island,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights / Tompkinsville-Stapleton-Clifton-Fox Hills,40.60519,-74.09446
+10305,SI,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills / Rosebank-Shore Acres-Park Hill,40.59575,-74.07554
+10306,SI,Staten Island,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights / Oakwood-Richmondtown,40.57184,-74.12468
+10307,SI,Staten Island,Tottenville-Charleston,40.50784,-74.24231
+10308,SI,Staten Island,Great Kills-Eltingville / Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,40.55314,-74.15129
+10309,SI,Staten Island,Annadale-Huguenot-Prince's Bay-Woodrow / Tottenville-Charleston,40.52984,-74.21879
+10310,SI,Staten Island,West New Brighton-Silver Lake-Grymes Hill / Port Richmond,40.63254,-74.11621
+10311,SI,Staten Island,New Springville-Willowbrook-Bulls Head-Travis,40.60523,-74.17956
+10312,SI,Staten Island,Annadale-Huguenot-Prince's Bay-Woodrow / Arden Heights-Rossville,40.545,-74.18088
+10314,SI,Staten Island,New Springville-Willowbrook-Bulls Head-Travis / Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,40.60091,-74.16293
+10451,BX,Bronx,Concourse-Concourse Village / Melrose,40.82097,-73.92383
+10452,BX,Bronx,Highbridge / Mount Eden-Claremont (West),40.8378,-73.92333
+10453,BX,Bronx,University Heights (South)-Morris Heights / Mount Hope,40.85248,-73.9133
+10454,BX,Bronx,Mott Haven-Port Morris / Hunts Point,40.8056,-73.91664
+10455,BX,Bronx,Melrose / Mott Haven-Port Morris,40.8148,-73.90862
+10456,BX,Bronx,Morrisania / Concourse-Concourse Village,40.83064,-73.90812
+10457,BX,Bronx,Tremont / Mount Hope,40.84571,-73.89794
+10458,BX,Bronx,Belmont / Bedford Park,40.86249,-73.88643
+10459,BX,Bronx,Longwood / Crotona Park East,40.82572,-73.89295
+10460,BX,Bronx,West Farms / Crotona Park East,40.84273,-73.87891
+10461,BX,Bronx,Morris Park / Throgs Neck-Schuylerville,40.84671,-73.84079
+10462,BX,Bronx,Pelham Parkway-Van Nest / Parkchester,40.84297,-73.85873
+10463,BX,Bronx,Riverdale-Spuyten Duyvil / Kingsbridge-Marble Hill,40.88842,-73.89905
+10464,BX,Bronx,Pelham Bay-Country Club-City Island / Eastchester-Edenwald-Baychester,40.8687,-73.80085
+10465,BX,Bronx,Throgs Neck-Schuylerville / Pelham Bay-Country Club-City Island,40.82815,-73.82225
+10466,BX,Bronx,Wakefield-Woodlawn / Eastchester-Edenwald-Baychester,40.89104,-73.8461
+10467,BX,Bronx,Williamsbridge-Olinville / Norwood,40.87522,-73.872
+10468,BX,Bronx,University Heights (North)-Fordham / Bedford Park,40.8681,-73.89986
+10469,BX,Bronx,Pelham Gardens / Eastchester-Edenwald-Baychester,40.86851,-73.84667
+10470,BX,Bronx,Wakefield-Woodlawn / Norwood,40.89598,-73.86805
+10471,BX,Bronx,Riverdale-Spuyten Duyvil / Kingsbridge-Marble Hill,40.90002,-73.9067
+10472,BX,Bronx,Soundview-Bruckner-Bronx River / Castle Hill-Unionport,40.82968,-73.86942
+10473,BX,Bronx,Soundview-Clason Point / Castle Hill-Unionport,40.81817,-73.85889
+10474,BX,Bronx,Hunts Point / Soundview-Bruckner-Bronx River,40.81061,-73.8846
+10475,BX,Bronx,Co-op City / Eastchester-Edenwald-Baychester,40.87528,-73.82702
+11004,QN,Queens,Glen Oaks-Floral Park-New Hyde Park / Bellerose,40.74621,-73.71147
+11005,QN,Queens,Glen Oaks-Floral Park-New Hyde Park,40.75661,-73.71424
+11101,QN,Queens,Long Island City-Hunters Point / Sunnyside,40.74679,-73.93917
+11102,QN,Queens,Old Astoria-Hallets Point / Astoria (Central),40.77161,-73.92619
+11103,QN,Queens,Astoria (East)-Woodside (North) / Astoria (Central),40.76261,-73.91334
+11104,QN,Queens,Sunnyside / Woodside,40.74484,-73.92049
+11105,QN,Queens,Astoria (North)-Ditmars-Steinway / Astoria (East)-Woodside (North),40.779,-73.90652
+11106,QN,Queens,Queensbridge-Ravenswood-Dutch Kills / Astoria (Central),40.76191,-73.93169
+11109,QN,Queens,Long Island City-Hunters Point,40.7463,-73.95699
+11201,BK,Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill / Brooklyn Heights,40.69474,-73.9904
+11203,BK,Brooklyn,East Flatbush-Rugby / East Flatbush-Farragut,40.64958,-73.93432
+11204,BK,Brooklyn,Bensonhurst / Mapleton-Midwood (West),40.61883,-73.98496
+11205,BK,Brooklyn,Fort Greene / Bedford-Stuyvesant (West),40.69654,-73.96807
+11206,BK,Brooklyn,East Williamsburg / Bedford-Stuyvesant (West),40.70188,-73.94253
+11207,BK,Brooklyn,East New York-New Lots / East New York (North),40.67016,-73.89383
+11208,BK,Brooklyn,East New York-City Line / Cypress Hills,40.67484,-73.87245
+11209,BK,Brooklyn,Bay Ridge / Bath Beach,40.622,-74.03002
+11210,BK,Brooklyn,Flatlands / Midwood,40.62801,-73.9463
+11211,BK,Brooklyn,East Williamsburg / Williamsburg,40.71428,-73.94602
+11212,BK,Brooklyn,Brownsville / East Flatbush-Remsen Village,40.6629,-73.91308
+11213,BK,Brooklyn,Crown Heights (North) / Crown Heights (South),40.67117,-73.93632
+11214,BK,Brooklyn,Bensonhurst / Gravesend (West),40.59989,-73.99624
+11215,BK,Brooklyn,Park Slope / Carroll Gardens-Cobble Hill-Gowanus-Red Hook,40.66255,-73.98687
+11216,BK,Brooklyn,Bedford-Stuyvesant (West) / Crown Heights (North),40.68085,-73.94929
+11217,BK,Brooklyn,Park Slope / Carroll Gardens-Cobble Hill-Gowanus-Red Hook,40.68242,-73.97943
+11218,BK,Brooklyn,Kensington / Windsor Terrace-South Slope,40.64314,-73.97646
+11219,BK,Brooklyn,Borough Park / Dyker Heights,40.63267,-73.99674
+11220,BK,Brooklyn,Sunset Park (West) / Sunset Park (Central),40.64098,-74.01626
+11221,BK,Brooklyn,Bedford-Stuyvesant (East) / Bushwick (East),40.6914,-73.92762
+11222,BK,Brooklyn,Greenpoint / East Williamsburg,40.72862,-73.94764
+11223,BK,Brooklyn,Gravesend (East)-Homecrest / Gravesend (West),40.59711,-73.97344
+11224,BK,Brooklyn,Coney Island-Sea Gate / Brighton Beach,40.57668,-73.989
+11225,BK,Brooklyn,Prospect Lefferts Gardens-Wingate / Crown Heights (South),40.6631,-73.95392
+11226,BK,Brooklyn,East Flatbush-Erasmus / Flatbush,40.64636,-73.95666
+11228,BK,Brooklyn,Dyker Heights / Bensonhurst,40.61678,-74.01337
+11229,BK,Brooklyn,Madison / Sheepshead Bay-Manhattan Beach-Gerritsen Beach,40.6005,-73.94456
+11230,BK,Brooklyn,Mapleton-Midwood (West) / Midwood,40.6221,-73.96525
+11231,BK,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook / Sunset Park (West),40.67679,-74.00558
+11232,BK,Brooklyn,Sunset Park (West) / Sunset Park (Central),40.65573,-74.00533
+11233,BK,Brooklyn,Ocean Hill / Bedford-Stuyvesant (East),40.67827,-73.91994
+11234,BK,Brooklyn,Marine Park-Mill Basin-Bergen Beach / Flatlands,40.60733,-73.91116
+11235,BK,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach / Brighton Beach,40.58413,-73.9473
+11236,BK,Brooklyn,Canarsie / East New York-New Lots,40.63953,-73.90099
+11237,BK,Brooklyn,Bushwick (West) / East Williamsburg,40.70427,-73.92108
+11238,BK,Brooklyn,Prospect Heights / Clinton Hill,40.67105,-73.96636
+11239,BK,Brooklyn,Spring Creek-Starrett City / East New York-City Line,40.64732,-73.87136
+11249,BK,Brooklyn,Williamsburg / South Williamsburg,40.71122,-73.96317
+11354,QN,Queens,Murray Hill-Broadway Flushing / Flushing-Willets Point,40.7686,-73.82742
+11355,QN,Queens,Queensboro Hill / East Flushing,40.75143,-73.82125
+11356,QN,Queens,College Point / Murray Hill-Broadway Flushing,40.78492,-73.84149
+11357,QN,Queens,Whitestone-Beechhurst / Bay Terrace-Clearview,40.78634,-73.81098
+11358,QN,Queens,Murray Hill-Broadway Flushing / Auburndale,40.76039,-73.79647
+11359,QN,Queens,Fort Totten,40.79139,-73.77663
+11360,QN,Queens,Bay Terrace-Clearview / Bayside,40.78025,-73.78159
+11361,QN,Queens,Bayside / Auburndale,40.76396,-73.7729
+11362,QN,Queens,Douglaston-Little Neck / Bayside,40.75899,-73.73583
+11363,QN,Queens,Douglaston-Little Neck,40.77253,-73.74649
+11364,QN,Queens,Oakland Gardens-Hollis Hills / Bayside,40.74625,-73.75599
+11365,QN,Queens,Fresh Meadows-Utopia / Auburndale,40.73984,-73.79499
+11366,QN,Queens,Pomonok-Electchester-Hillcrest / Fresh Meadows-Utopia,40.73111,-73.7804
+11367,QN,Queens,Kew Gardens Hills / Queensboro Hill,40.73044,-73.82274
+11368,QN,Queens,Corona / North Corona,40.74962,-73.85264
+11369,QN,Queens,East Elmhurst / Jackson Heights,40.76345,-73.87222
+11370,QN,Queens,Jackson Heights / Astoria (North)-Ditmars-Steinway,40.77554,-73.88766
+11371,QN,Queens,LaGuardia Airport,40.77445,-73.87316
+11372,QN,Queens,Jackson Heights / Elmhurst,40.75172,-73.88367
+11373,QN,Queens,Elmhurst / Rego Park,40.73892,-73.87854
+11374,QN,Queens,Rego Park / Forest Hills,40.72647,-73.86144
+11375,QN,Queens,Forest Hills / Kew Gardens,40.72315,-73.84373
+11377,QN,Queens,Woodside / Astoria (East)-Woodside (North),40.74483,-73.90516
+11378,QN,Queens,Maspeth / Sunnyside,40.72493,-73.91034
+11379,QN,Queens,Middle Village / Maspeth,40.71709,-73.88056
+11385,QN,Queens,Ridgewood / Glendale,40.70103,-73.89011
+11411,QN,Queens,Cambria Heights / St. Albans,40.69406,-73.73623
+11412,QN,Queens,St. Albans / Hollis,40.69804,-73.759
+11413,QN,Queens,Laurelton / Springfield Gardens (South)-Brookville,40.67002,-73.75116
+11414,QN,Queens,Howard Beach-Lindenwood / Ozone Park,40.65821,-73.84486
+11415,QN,Queens,Kew Gardens / Richmond Hill,40.70808,-73.82801
+11416,QN,Queens,Ozone Park (North) / Ozone Park,40.68458,-73.84967
+11417,QN,Queens,Ozone Park / South Ozone Park,40.67641,-73.84455
+11418,QN,Queens,Richmond Hill / Kew Gardens,40.70032,-73.83603
+11419,QN,Queens,South Ozone Park / South Richmond Hill,40.68863,-73.82302
+11420,QN,Queens,South Ozone Park / Baisley Park,40.67352,-73.8177
+11421,QN,Queens,Woodhaven / Richmond Hill,40.69403,-73.85865
+11422,QN,Queens,Rosedale / Laurelton,40.66052,-73.73659
+11423,QN,Queens,Hollis / Jamaica Estates-Holliswood,40.71564,-73.76825
+11424,QN,Queens,Kew Gardens,40.71397,-73.82809
+11426,QN,Queens,Bellerose / Glen Oaks-Floral Park-New Hyde Park,40.73641,-73.7223
+11427,QN,Queens,Bellerose / Queens Village,40.73095,-73.74568
+11428,QN,Queens,Queens Village / Bellerose,40.72099,-73.74222
+11429,QN,Queens,Queens Village / Cambria Heights,40.70958,-73.73843
+11430,QN,Queens,John F. Kennedy International Airport,40.64703,-73.78716
+11432,QN,Queens,Jamaica Estates-Holliswood / Jamaica,40.71492,-73.79295
+11433,QN,Queens,South Jamaica / Jamaica,40.69805,-73.78676
+11434,QN,Queens,Springfield Gardens (North)-Rochdale Village / Baisley Park,40.67683,-73.77623
+11435,QN,Queens,Jamaica Hills-Briarwood / Jamaica,40.70111,-73.80968
+11436,QN,Queens,Baisley Park / South Ozone Park,40.67587,-73.79664
+11439,QN,Queens,Pomonok-Electchester-Hillcrest / Jamaica Estates-Holliswood,40.72199,-73.79457
+11451,QN,Queens,Jamaica,40.7012,-73.79579
+11691,QN,Queens,Far Rockaway-Bayswater / Rockaway Beach-Arverne-Edgemere,40.60173,-73.76177
+11692,QN,Queens,Rockaway Beach-Arverne-Edgemere / Far Rockaway-Bayswater,40.59371,-73.79209
+11693,QN,Queens,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel / Rockaway Beach-Arverne-Edgemere,40.59657,-73.81665
+11694,QN,Queens,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel / Rockaway Beach-Arverne-Edgemere,40.57548,-73.85093
+11697,QN,Queens,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,40.55718,-73.91384
